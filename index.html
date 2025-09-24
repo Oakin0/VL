@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VL All Done Solutions - Limpeza Profissional de Lixeiras</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader">
+      <i class="fas fa-spray-sparkles"></i>
+    </div>
+    <p>Carregando VL All Done Solutions...</p>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <i class="fas fa-spray-sparkles"></i>
+        <h1>VL All Done Solutions</h1>
+      </div>
+      <nav class="nav">
+        <a href="#home" class="nav-link active">Início</a>
+        <a href="#services" class="nav-link">Serviços</a>
+        <a href="#benefits" class="nav-link">Vantagens</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contato</a>
+      </nav>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-background">
+      <div class="bubble bubble-1"></div>
+      <div class="bubble bubble-2"></div>
+      <div class="bubble bubble-3"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Limpeza Profissional de <span class="highlight">Lixeiras</span></h1>
+          <p class="hero-subtitle">Solução higiênica, ecológica e eficiente para manter suas lixeiras sempre limpas e sem odores</p>
+          <div class="hero-stats">
+            <div class="stat">
+              <i class="fas fa-check-circle"></i>
+              <span>100% Ecológico</span>
+            </div>
+            <div class="stat">
+              <i class="fas fa-bolt"></i>
+              <span>Serviço Rápido</span>
+            </div>
+            <div class="stat">
+              <i class="fas fa-shield-alt"></i>
+              <span>Higiênico</span>
+            </div>
+          </div>
+          <button class="cta-btn primary" onclick="scrollToSection('contact')">
+            <i class="fas fa-calendar-check"></i>
+            Agendar Serviço
+          </button>
+        </div>
+        <div class="hero-visual">
+          <div class="bin-container">
+            <div class="bin bin-dirty">
+              <i class="fas fa-trash"></i>
+            </div>
+            <div class="arrow">
+              <i class="fas fa-long-arrow-alt-right"></i>
+            </div>
+            <div class="bin bin-clean">
+              <i class="fas fa-trash"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title">Nossos <span class="highlight">Serviços</span></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3>Residencial</h3>
+          <p>Limpeza completa de lixeiras domésticas com produtos seguros para sua família</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Lixeiras de 50L a 240L</li>
+            <li><i class="fas fa-check"></i> Produtos biodegradáveis</li>
+            <li><i class="fas fa-check"></i> Agendamento flexível</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Comercial</h3>
+          <p>Soluções para condomínios, empresas e estabelecimentos comerciais</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Múltiplas lixeiras</li>
+            <li><i class="fas fa-check"></i> Planos corporativos</li>
+            <li><i class="fas fa-check"></i> Relatórios mensais</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-industry"></i>
+          </div>
+          <h3>Industrial</h3>
+          <p>Limpeza especializada para lixeiras industriais de grande capacidade</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Até 1000L</li>
+            <li><i class="fas fa-check"></i> Produtos específicos</li>
+            <li><i class="fas fa-check"></i> Equipamento industrial</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price Estimator -->
+  <section class="estimator-section">
+    <div class="container">
+      <div class="estimator-card">
+        <h2><i class="fas fa-calculator"></i> Simulador de Preços</h2>
+        <p>Descubra o valor do serviço personalizado para suas necessidades</p>
+        
+        <div class="estimator-controls">
+          <div class="control-group">
+            <label for="bins">
+              <i class="fas fa-trash-alt"></i>
+              Quantidade de Lixeiras: <span id="binsValue">1</span>
+            </label>
+            <input type="range" id="bins" min="1" max="10" value="1" class="slider">
+          </div>
+
+          <div class="control-group">
+            <label for="frequency">
+              <i class="fas fa-calendar-alt"></i>
+              Frequência de Limpeza:
+            </label>
+            <select id="frequency" class="select-custom">
+              <option value="weekly">Semanal</option>
+              <option value="biweekly">Quinzenal</option>
+              <option value="monthly" selected>Mensal</option>
+              <option value="single">Avulso</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label for="size">
+              <i class="fas fa-arrows-alt-v"></i>
+              Tamanho das Lixeiras:
+            </label>
+            <select id="size" class="select-custom">
+              <option value="small">Pequena (50L-100L)</option>
+              <option value="medium" selected>Média (120L-240L)</option>
+              <option value="large">Grande (300L-1000L)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="price-display">
+          <div class="price-badge">
+            <span class="price-label">Preço Estimado</span>
+            <span class="price-amount">R$ <span id="price">25</span></span>
+            <span class="price-note">por limpeza</span>
+          </div>
+          <button class="cta-btn secondary" onclick="scrollToSection('contact')">
+            <i class="fas fa-whatsapp"></i>
+            Solicitar Orçamento
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section id="benefits" class="benefits">
+    <div class="container">
+      <h2 class="section-title">Por que Escolher a <span class="highlight">VL All Done</span>?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h3>Ecológico</h3>
+          <p>Produtos 100% biodegradáveis que não agridem o meio ambiente</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>Rápido</h3>
+          <p>Serviço concluído em minutos, sem atrapalhar sua rotina</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-shield-virus"></i>
+          </div>
+          <h3>Higiênico</h3>
+          <p>Elimina 99,9% das bactérias e previne mau cheiro</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h3>Mobile</h3>
+          <p>Levamos o serviço até você, não precisa se preocupar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Perguntas <span class="highlight">Frequentes</span></h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Com que frequência devo limpar minhas lixeiras?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Recomendamos limpeza mensal para manter as lixeiras sempre higienizadas e sem odores. Para uso intensivo ou climas quentes, quinzenal é ideal.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>O processo é realmente ecológico?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Sim! Usamos apenas produtos biodegradáveis e a água é tratada antes do descarte. Todo nosso processo é pensado para minimizar o impacto ambiental.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Preciso estar em casa durante o serviço?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Não! Basta deixar as lixeiras acessíveis. Nossa equipe executa todo o serviço sem necessidade de sua presença.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Quanto tempo dura cada limpeza?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Cada lixeira leva em média 5-7 minutos. Uma residência com 3 lixeiras fica pronta em menos de 30 minutos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Entre em <span class="highlight">Contato</span></h2>
+          <p>Pronto para lixeiras limpas e sem odor? Fale conosco!</p>
+          
+          <div class="contact-methods">
+            <div class="contact-method">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Telefone</h4>
+                <p>(11) 99999-9999</p>
+              </div>
+            </div>
+            <div class="contact-method">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>E-mail</h4>
+                <p>contato@vlalldone.com</p>
+              </div>
+            </div>
+            <div class="contact-method">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Área de Atuação</h4>
+                <p>Grande São Paulo e Região</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <h3><i class="fas fa-paper-plane"></i> Envie sua Mensagem</h3>
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Seu nome completo" required>
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="form-group">
+            <input type="tel" name="phone" placeholder="Seu telefone" required>
+            <i class="fas fa-phone"></i>
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Seu e-mail" required>
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="form-group">
+            <textarea name="message" placeholder="Conte-nos sobre suas necessidades..." rows="4"></textarea>
+            <i class="fas fa-comment"></i>
+          </div>
+          <button type="submit" class="cta-btn primary">
+            <i class="fas fa-paper-plane"></i>
+            Enviar Mensagem
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="logo">
+            <i class="fas fa-spray-sparkles"></i>
+            <h3>VL All Done Solutions</h3>
+          </div>
+          <p>Limpando suas lixeiras, preservando nosso planeta.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#benefits">Vantagens</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#services">Residencial</a></li>
+            <a href="#services">Comercial</a></li>
+            <li><a href="#services">Industrial</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 VL All Done Solutions. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
